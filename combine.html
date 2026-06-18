@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Investment Research Hub | Kushal Lunia</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+body { font-family:'Inter',sans-serif; background:#f8fafc; color:#1e293b; line-height:1.7; margin:0; }
+.container { width:90%; max-width:1200px; margin:auto; }
+.hero { background:linear-gradient(135deg,#0f172a,#1e293b); color:white; padding:60px 20px; text-align:center; }
+.hero h1 { font-size:2.5rem; margin-bottom:15px; }
+.tabs { display:flex; justify-content:center; margin:30px 0; flex-wrap:wrap; }
+.tab-button { background:#2563eb; color:white; border:none; padding:10px 20px; margin:5px; border-radius:6px; cursor:pointer; font-weight:600; }
+.tab-button.active { background:#1d4ed8; }
+.tab-content { display:none; }
+.tab-content.active { display:block; }
+.card { background:white; padding:25px; border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.08); margin-bottom:20px; }
+.btn { text-decoration:none; display:inline-block; background:#2563eb; color:white; padding:8px 14px; border-radius:6px; font-weight:600; }
+.btn:hover { background:#1d4ed8; }
+.footer { background:#0f172a; color:white; text-align:center; padding:20px; margin-top:40px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <h1>📊 Investment Research Hub</h1>
+    <p>A unified dashboard combining Stock, Mutual Fund Portfolio, Scheme, and ETF vs MF research.</p>
+  </div>
+</header>
+
+<!-- Common Sections -->
+<div class="container">
+  <div class="card">
+    <h2>About Project</h2>
+    <p>This hub consolidates multiple dashboards into one framework, enabling structured analysis of stocks, mutual funds, and ETFs with consistent methodology.</p>
+  </div>
+  <div class="card">
+    <h2>Philosophy</h2>
+    <p>Past data tells the story, but investment decisions depend on understanding the future. This hub bridges that gap with financial analysis, visualization, and decision support.</p>
+  </div>
+  <div class="card">
+    <h2>Why Use</h2>
+    <ul>
+      <li>Reduce manual research time</li>
+      <li>Identify risks and opportunities quickly</li>
+      <li>Evaluate management/fund quality</li>
+      <li>Develop structured investment theses</li>
+      <li>Consistent framework across asset classes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Tabs -->
+<div class="tabs">
+  <button class="tab-button active" onclick="openTab(event,'stocks')">Fundamental Stock Analysis</button>
+  <button class="tab-button" onclick="openTab(event,'portfolio')">Mutual Fund Portfolio</button>
+  <button class="tab-button" onclick="openTab(event,'scheme')">Mutual Fund Scheme Research</button>
+  <button class="tab-button" onclick="openTab(event,'etf')">ETF vs Mutual Fund</button>
+</div>
+
+<!-- Tab Content -->
+<div class="container">
+
+  <!-- Stocks -->
+  <div id="stocks" class="tab-content active">
+    <div class="card"><h3>Reliance Industries</h3><a class="btn" href="Reliance_Industries_Research_terminal.html">View Dashboard</a></div>
+    <div class="card"><h3>Galaxy Bearings</h3><a class="btn" href="Galaxy_Bearings_Research_terminal.html">View Dashboard</a></div>
+    <div class="card"><h3>HDFC Bank</h3><a class="btn" href="Hdfc_Bank_Research_terminal.html">View Dashboard</a></div>
+    <div class="card"><h3>Trident Limited</h3><a class="btn" href="Trident_Research_terminal.html">View Dashboard</a></div>
+    <div class="card"><h3>Micron Technology (USA)</h3><a class="btn" href="MU_Research_Terminal.html">View Dashboard</a></div>
+  </div>
+
+  <!-- Portfolio -->
+  <div id="portfolio" class="tab-content">
+    <div class="card"><h3>Portfolio 1</h3><a class="btn" href="Mutual Fund Demo Portfolio Review 1.html">View Dashboard</a></div>
+    <div class="card"><h3>Portfolio 2</h3><a class="btn" href="Mutual Fund Demo Portfolio Review 2.html">View Dashboard</a></div>
+    <div class="card"><h3>Portfolio 3</h3><a class="btn" href="portfolio_3_dashboard.html">View Dashboard</a></div>
+    <div class="card"><h3>Portfolio 4</h3><a class="btn" href="portfolio_4_dashboard.html">View Dashboard</a></div>
+  </div>
+
+  <!-- Scheme -->
+  <div id="scheme" class="tab-content">
+    <div class="card"><h3>Scheme 1: UTI Silver ETF FoF</h3><a class="btn" href="uti_silver_etf_fof_report.html">View Report</a></div>
+    <div class="card"><h3>Scheme 2</h3><a class="btn" href="scheme_2_research.html">View Report</a></div>
+    <div class="card"><h3>Scheme 3</h3><a class="btn" href="scheme_3_research.html">View Report</a></div>
+    <div class="card"><h3>Scheme 4</h3><a class="btn" href="scheme_4_research.html">View Report</a></div>
+  </div>
+
+  <!-- ETF vs MF -->
+  <div id="etf" class="tab-content">
+    <div class="card"><h3>Nifty 50 ETF</h3><a class="btn" href="#">Analyze Now</a></div>
+    <div class="card"><h3>Vanguard S&P 500 (VOO)</h3><a class="btn" href="#">Analyze Now</a></div>
+    <div class="card"><h3>Parag Parikh Flexi Cap</h3><a class="btn" href="#">Analyze Now</a></div>
+    <div class="card"><h3>Vanguard S&P 500 Index Fund</h3><a class="btn" href="#">Analyze Now</a></div>
+    <div class="card"><h3>Overlap Analysis</h3><a class="btn" href="#">Analyze Now</a></div>
+  </div>
+
+</div>
+
+<footer class="footer">
+  <p>Developed by Kushal Lunia • Unified Investment Research Hub</p>
+</footer>
+
+<script>
+function openTab(evt, tabName) {
+  var i, tabcontent, tabbuttons;
+  tabcontent = document.getElementsByClassName("tab-content");
+  for (i = 0; i < tabcontent.length; i++) { tabcontent[i].style.display = "none"; tabcontent[i].classList.remove("active"); }
+  tabbuttons = document.getElementsByClassName("tab-button");
+  for (i = 0; i < tabbuttons.length; i++) { tabbuttons[i].classList.remove("active"); }
+  document.getElementById(tabName).style.display = "block";
+  document.getElementById(tabName).classList.add("active");
+  evt.currentTarget.classList.add("active");
+}
+</script>
+
+</body>
+</html>
